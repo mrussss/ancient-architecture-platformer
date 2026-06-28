@@ -1,0 +1,24 @@
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #eef6fb;
+  font-family:
+    Inter, "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+#game {
+  width: min(100vw, 1280px);
+}
+
+canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
